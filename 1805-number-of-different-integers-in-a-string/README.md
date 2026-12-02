@@ -40,5 +40,5 @@ the leading zeros are ignored when comparing their decimal values.
 </ul>
 
 
-<hr><p><strong>Accepted</strong> &mdash; Time: 0 ms (100.00%), Space: 8.5 MB (99.59%)</p>
+<hr><p><strong>Accepted</strong> &mdash; Time: 1 ms (44.49%), Space: 9.2 MB (18.78%)</p>
 
